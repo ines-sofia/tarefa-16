@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposta nº2</title>
+    <link rel="stylesheet" href="css/styleanos.css">
+</head>
+<body>
+
+<a href="index.html">
+    <img src="img/casa.png" alt="">
+</a>
+
+<div id="livro">📘</div>
+
+<div id="instrucoes">
+    <div>
+        <h3>Instruções</h3>
+        <p>
+            A antiga raça de Gulamatu é muito avançada no seu esquema de cálculo dos anos.
+            Eles entendem o que é o ano bissexto e têm também alguns anos em que ocorrem festivais.
+        </p>
+        <p>
+            Festival Huluculu: anos divisíveis por 15<br>
+            Festival Bulukulu: anos bissextos divisíveis por 55
+        </p>
+        <p>
+            Se o ano não for bissexto nem de festival, será indicado como
+            <strong>This is an ordinary year.</strong>
+        </p>
+        <p>
+            Ordem de impressão:<br>
+            leap year → huluculu → bulukulu
+        </p>
+    </div>
+</div>
+
+<h2>Calendário da Raça Gulamatu</h2>
+
+<div class="layout">
+    <textarea
+    id="entrada"
+    rows="8"
+    placeholder="Digite os anos, um por linha"></textarea>
+    <pre id="resultado"></pre>
+</div>
+
+<button onclick="processar()">Analisar anos</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
+

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposta nº1</title>
+    <link rel="stylesheet" href="css/styletrian.css">
+</head>
+<body>
+
+<a href="index.html">
+    <img src="img/casa.png" alt="">
+</a>
+
+<div id="livro">
+    <img src="img/marcador-de-livro (1).png" alt="">
+</div>
+
+<div id="instrucoes">
+    <div>
+        <h3>Instruções</h3>
+        <p>Escolhe o tipo de dados, insere os valores e clica em calcular.</p>
+        <p>Ângulos inválidos: 0°, 180°, 360°.</p>
+        <p>A soma dos ângulos deve ser 180°.</p>
+    </div>
+</div>
+
+<h2>Classificação de Triângulos</h2>
+
+<select id="tipo">
+    <option value="">-- Seleciona uma opção --</option>
+    <option value="3L">Três lados</option>
+    <option value="2L1A">Dois lados e um ângulo</option>
+    <option value="1L2A">Um lado e dois ângulos</option>
+    <option value="3A">Três ângulos</option>
+</select>
+
+<div id="inputs"></div>
+
+<button id="calcular" class="hidden">Calcular</button>
+
+<div id="resultado"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
